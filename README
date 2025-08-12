@@ -1,0 +1,73 @@
+# Student Performance Factors Analysis
+
+This project analyzes the factors affecting student exam scores using a dataset of academic, social, and personal attributes. The analysis is performed in [task_1_elevvo.ipynb](task_1_elevvo.ipynb).
+
+## Dataset
+
+- **File:** [StudentPerformanceFactors.csv](StudentPerformanceFactors.csv)
+- **Target:** `Exam_Score`
+- **Features:** Hours_Studied, Attendance, Parental_Involvement, Access_to_Resources, Extracurricular_Activities, Sleep_Hours, Previous_Scores, Motivation_Level, Internet_Access, Tutoring_Sessions, Family_Income, Teacher_Quality, School_Type, Peer_Influence, Physical_Activity, Learning_Disabilities, Parental_Education_Level, Distance_from_Home, Gender
+
+## Steps in the Notebook
+
+1. **Import Libraries**
+   - pandas, numpy, matplotlib, seaborn, scikit-learn modules for data analysis and modeling.
+
+2. **Load Data**
+   - Read the dataset using `pd.read_csv`.
+
+3. **Missing Value Handling**
+   - Check for missing values.
+   - Drop rows with missing values to ensure clean data.
+
+4. **Data Exploration**
+   - Display dataset info and summary.
+   - Plot histograms for numeric columns to visualize distributions.
+
+5. **Feature Engineering**
+   - Identify numeric and categorical columns.
+   - Define ordinal and nominal categorical columns.
+   - Encode nominal columns using one-hot encoding (`pd.get_dummies`).
+   - Encode ordinal columns using `LabelEncoder`.
+
+6. **Outlier Removal**
+   - Remove rows where `Exam_Score` > 100.
+   - Remove outliers using the Z-score method (keep rows where all features are within 3 standard deviations).
+
+7. **Train/Test Split**
+   - Split the data into training and testing sets (80/20 split).
+
+8. **Linear Regression Model**
+   - Train a linear regression model on the training data.
+   - Predict exam scores on the test set.
+   - Evaluate using Mean Squared Error (MSE), R-squared (R2), and Mean Absolute Error (MAE).
+   - Visualize actual vs. predicted scores.
+
+9. **Polynomial Regression Model**
+   - Transform features using polynomial features (degree 2).
+   - Train a linear regression model on the transformed features.
+   - Predict and evaluate as above.
+   - Visualize actual vs. predicted scores.
+
+10. **Model Comparison**
+    - Print and plot a comparison of Linear Regression and Polynomial Regression performance metrics.
+
+11. **Results Table**
+    - Display a DataFrame comparing actual and predicted exam scores for both models.
+
+## How to Run
+
+1. Install dependencies:
+    ```sh
+    pip install pandas numpy matplotlib seaborn scikit-learn
+    ```
+2. Open [task_1_elevvo.ipynb](task_1_elevvo.ipynb) in Jupyter Notebook or VS Code.
+3. Run all cells to reproduce the analysis and results.
+
+## Notes
+
+- The notebook demonstrates basic data cleaning, encoding, regression modeling, and evaluation.
+- Both linear and polynomial regression are compared to assess model performance.
+
+---
+For contact: omar.senosy1010@gmail.com
